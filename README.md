@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Flux-Frontiers/quiltwright/main/assets/quiltwright_banner.png" alt="Quiltwright" width="720"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Flux-Frontiers/quiltwright/main/assets/quiltwright_banner.png">
+    <img src="https://raw.githubusercontent.com/Flux-Frontiers/quiltwright/main/assets/quiltwright_banner_paper.png" alt="Quiltwright" width="720"/>
+  </picture>
 </p>
 
 [![Python](https://img.shields.io/badge/python-3.12%20%7C%203.13-blue.svg)](https://www.python.org/)
