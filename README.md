@@ -8,7 +8,7 @@
 [![Python](https://img.shields.io/badge/python-3.12%20%7C%203.13-blue.svg)](https://www.python.org/)
 [![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-blue.svg)](LICENSE)
 [![PyPI](https://img.shields.io/pypi/v/quiltwright.svg)](https://pypi.org/project/quiltwright/)
-[![Version](https://img.shields.io/badge/version-0.17.0-blue.svg)](https://github.com/Flux-Frontiers/quiltwright/releases)
+[![Version](https://img.shields.io/badge/version-0.17.1-blue.svg)](https://github.com/Flux-Frontiers/quiltwright/releases)
 [![Tests](https://github.com/Flux-Frontiers/quiltwright/actions/workflows/tests.yml/badge.svg)](https://github.com/Flux-Frontiers/quiltwright/actions/workflows/tests.yml)
 [![Docs](https://img.shields.io/badge/docs-flux--frontiers.github.io-blue.svg)](https://flux-frontiers.github.io/quiltwright/)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21798503-blue.svg)](https://doi.org/10.5281/zenodo.21798503)
@@ -32,7 +32,7 @@ for geometric ML manifolds and by
 [pypdb2pov](https://github.com/Flux-Frontiers/pypdb2pov) for molecular
 structures, but neither is a prerequisite. If you can render it, you can hang it in the air.
 
-![Eric's Science Museum, the canonical POV-Ray render](https://raw.githubusercontent.com/Flux-Frontiers/quiltwright/v0.17.0/gallery/museum.png)
+![Eric's Science Museum, the canonical POV-Ray render](https://raw.githubusercontent.com/Flux-Frontiers/quiltwright/v0.17.1/gallery/museum.png)
 
 *A career in structural biophysics, arranged as exhibits: B-DNA and Z-DNA
 under bell jars, Ras and my original **DNA Under Glass** on the walls. The molecular
@@ -45,6 +45,10 @@ panels, or into 2-D video for Hololuminescent displays. A third output -- a
 ---
 
 ## Latest news
+
+**v0.17.1 (2026-12-29).** A maintenance release: the Art Techno logo, and a
+development lock with 30 low and medium filelock alerts closed. The rendering
+code is the same as in 0.17.0.
 
 **v0.17.0 (2026-11-02).** Cycles renders movies. `render_cycles_path()` takes
 one camera per frame and renders the whole path in one Blender session, so
@@ -333,7 +337,7 @@ on Zenodo.
   title   = {Quiltwright: Holographic Output for Looking Glass Displays},
   url     = {https://github.com/Flux-Frontiers/quiltwright},
   doi     = {10.5281/zenodo.21798503},
-  version = {0.17.0},
+  version = {0.17.1},
   year    = {2026}
 }
 ```
