@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+## [0.17.1] - 2026-12-29
+
 ### Changed
 
 - **An Art Techno logo replaces the indigo one.** The quilt: the grid of
@@ -18,6 +20,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
   the icon as its header logo and favicon (`docs/assets/`), on a black
   header in place of the indigo one. The old `assets/logo_pack/` is removed.
   No code changes.
+
+### Security
+
+- **Lock patched for 30 Dependabot alerts**, all low or medium: filelock
+  4.7.0, through virtualenv in the dev group. An installed quiltwright never
+  used it.
 
 ## [0.17.0] - 2026-11-02
 
